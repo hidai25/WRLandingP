@@ -46,6 +46,7 @@ body { background: #14112e; }
 
 .contact p { margin-top: 14px; color: var(--soft); }
 .home footer { display: flex; flex-wrap: wrap; gap: 8px 24px; max-width: 1120px; margin: 0 auto; padding: 28px 24px 110px; color: var(--soft); font-size: 16px; }
+.home footer button { padding: 0; border: 0; background: none; color: var(--sun); font: inherit; text-decoration: underline; cursor: pointer; }
 
 @media (max-width: 860px) {
   .home section { padding: 52px 20px; }

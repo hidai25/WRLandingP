@@ -4,3 +4,6 @@
   padding: 0;
   font-family: 'Jost', sans-serif;
 }
+
+.cookie-answers { display: flex; padding: 4px 16px 12px 6px; }
+@media (min-width: 700px) { .cookie-answers { padding: 8px 16px 8px 0; } }

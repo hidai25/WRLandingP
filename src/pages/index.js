@@ -1,4 +1,6 @@
 import React, { useEffect, useRef } from 'react';
+import { resetCookieConsentValue } from 'react-cookie-consent';
+import { CHOICE, forgetAnalytics } from '../analytics';
 import './home.css';
 import badge from '../images/appstore2.svg';
 import icon from '../images/game/icon.png';
@@ -34,6 +36,9 @@ const StoreLink = () => (
     <img src={badge} alt="Download on the App Store" width="180" height="60" />
   </a>
 );
+
+// Ask again. The fresh page starts without Google Analytics.
+const askAgain = () => { resetCookieConsentValue(CHOICE); forgetAnalytics(); window.location.reload(); };
 
 const Home = () => {
   const video = useRef(null);
@@ -120,6 +125,7 @@ const Home = () => {
         <span>© {new Date().getFullYear()} WristRoad</span>
         <a href="/support/">Support</a>
         <a href="/privacy/">Privacy</a>
+        <button type="button" onClick={askAgain}>Cookie settings</button>
       </footer>
     </div>
   );
