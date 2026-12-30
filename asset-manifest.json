@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/static/css/main.cf277134.chunk.css",
-    "main.js": "/static/js/main.f108a3b8.chunk.js",
-    "main.js.map": "/static/js/main.f108a3b8.chunk.js.map",
+    "main.css": "/static/css/main.7ac3ab2b.chunk.css",
+    "main.js": "/static/js/main.5a0d20b0.chunk.js",
+    "main.js.map": "/static/js/main.5a0d20b0.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.aa1e989e.js",
     "runtime-main.js.map": "/static/js/runtime-main.aa1e989e.js.map",
-    "static/js/2.6dbe43e1.chunk.js": "/static/js/2.6dbe43e1.chunk.js",
-    "static/js/2.6dbe43e1.chunk.js.map": "/static/js/2.6dbe43e1.chunk.js.map",
+    "static/js/2.5e567df4.chunk.js": "/static/js/2.5e567df4.chunk.js",
+    "static/js/2.5e567df4.chunk.js.map": "/static/js/2.5e567df4.chunk.js.map",
     "index.html": "/index.html",
-    "static/css/main.cf277134.chunk.css.map": "/static/css/main.cf277134.chunk.css.map",
-    "static/js/2.6dbe43e1.chunk.js.LICENSE.txt": "/static/js/2.6dbe43e1.chunk.js.LICENSE.txt",
+    "static/css/main.7ac3ab2b.chunk.css.map": "/static/css/main.7ac3ab2b.chunk.css.map",
+    "static/js/2.5e567df4.chunk.js.LICENSE.txt": "/static/js/2.5e567df4.chunk.js.LICENSE.txt",
     "static/media/alps.4dfe8414.png": "/static/media/alps.4dfe8414.png",
     "static/media/appstore2.8c4986ee.svg": "/static/media/appstore2.8c4986ee.svg",
     "static/media/canyon.67af6add.png": "/static/media/canyon.67af6add.png",
@@ -23,8 +23,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.aa1e989e.js",
-    "static/js/2.6dbe43e1.chunk.js",
-    "static/css/main.cf277134.chunk.css",
-    "static/js/main.f108a3b8.chunk.js"
+    "static/js/2.5e567df4.chunk.js",
+    "static/css/main.7ac3ab2b.chunk.css",
+    "static/js/main.5a0d20b0.chunk.js"
   ]
 }
